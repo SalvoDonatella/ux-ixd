@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, "Be Vietnam Pro", sans-serif;
+  --font-header: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif, ;
+
+  --color-pink: #FFDDF9;
+  --color-yellow: #FFFBCC;
+  --color-blue: #AEE5FF;
+  --color-pink-accent: #FFC8F5;
+  --color-blue-accent: #7BDFEA;
+  --color-black: #000000;
+}
+
+:root {
+  --rule: 1.5px;
+}
