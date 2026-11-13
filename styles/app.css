@@ -1,18 +1,39 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, "Be Vietnam Pro", sans-serif;
-  --font-header: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif, ;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 
-  --color-pink: #FFDDF9;
-  --color-yellow: #FFFBCC;
-  --color-blue: #AEE5FF;
-  --color-pink-accent: #FFC8F5;
-  --color-blue-accent: #7BDFEA;
+  --color-white: #FFFFFF;
   --color-black: #000000;
+  --color-purple: #A388EE;
+  --color-pink: #FFB2EF;
+  --color-pink-light: #FCDFFF;
+  --color-blue: #B2CDFF;
+  --color-blue-light: #D2D7FF;
+  --color-green: #BEFFB2;
+  --color-green-light: #CAFFD3;
+  --color-red: #FFB2BA;
+  --color-red-light: #FFDFDF;
+  
+
+
 }
 
-:root {
-  --rule: 1.5px;
+@layer components {
+  .header-text {
+    @apply text-7xl font-bold pb-4 pt-16
+  }
+
+  .body-text {
+    @apply text-4xl font-normal pb-4
+  }
+
+  .lg-text {
+    @apply text-center text-5xl font-semibold
+  }
+
+  .sm-text {
+    @apply text-2xl font-normal pt-4 pb-8
+  }
+
 }
