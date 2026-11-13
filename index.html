@@ -2,7 +2,7 @@
 <html lang="en-IE">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Website</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,42 +13,63 @@
   </head>
 
 
-  <body class="bg-purple font-display">
-    <img class="size-40 left-[80px] top-[539px] absolute" src="images/4star.png" />
-    <img class="w-44 h-36 left-[1700px] top-[445px] absolute origin-top-left rotate-[40deg]" src="images/heart.png" />
-    <img class="size-36 left-[-14.51px] top-[1038.75px] absolute origin-top-left rotate-[18deg]" src="images/speech.png" />
-    <img class="w-40 h-36 left-[1800px] top-[1022px] absolute" src="images/star.png" />
+  <body class="bg-purple font-display grid grid-cols-12 px-32">
 
+    <div class="col-span-12 flex">
+      <div class="lg-text mb-24 mt-8 px-8 py-8 bg-white rounded-3xl shadow-[8px_8px_0px_0px_black] outline outline-[5px] outline-offset-[-5px] outline-black overflow-hidden">Overview</div>
+      <div class="lg-text mb-24 mt-8 py-8 bg-white shadow-[0px_8px_0px_0px_black] outline outline-[5px] outline-offset-[-5px] outline-black overflow-hidden">Courses</div>
+      <div class="lg-text mb-24 mt-8 py-8 bg-white shadow-[0px_8px_0px_0px_black] outline outline-[5px] outline-offset-[-5px] outline-black overflow-hidden">Events</div>
+      <div class="lg-text mb-24 mt-8 py-8 bg-white rounded-3xl shadow-[8px_8px_0px_0px_black] outline outline-[5px] outline-offset-[-5px] outline-black  overflow-hidden">Support</div>
+    </div>
 
-
-    <div class="flex flex-col mx-60 my-40 px-28 py-8 bg-white rounded-tl-3xl rounded-tr-3xl shadow-[16px_8px_0px_9px_black] border-l-[10px] border-t-[8px] border-black">
-      <div class="header-text">Hero</div>
-      <div class="body-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James</div>
+    <div class="col-span-12 p-[24px] bg-white rounded-tl-3xl rounded-tr-3xl shadow-[16px_8px_0px_9px_black] border-l-[10px] border-t-[8px] border-black">
+      <div class="header-text">Welcome <i class="fa-solid fa-door-open"></i></div>
+      <div class="body-text pb-25">Here at _____ University, we pride ourselves in our commitment to academic excellence, innovative thinking, and a vibrant campus community. Our students are encouraged to explore new ideas, grow beyond the classroom, and develop the skills they need to lead, create, and succeed in the world. Want to find out more about us? Take a look at at the classes we offer, events happpening on campus and support services we offer! </div>
       
 
-      <div class="header-text">Courses</div>
-      <div class="grid grid-cols-2 gap-10">
-        <div class="bg-pink rounded-2xl px-8 py-4 shadow-[4px_5px_0px_0px_black] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
-          <div class="bg-pink-light rounded-2xl shadow-[4px_5px_0px_0px_black] border-[3px] border-black lg-text w-fit px-4 py-2"> Art </div>
-          <div class="sm-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James</div>
+      <div class="header-text">Courses <i class="fa-solid fa-book-open"></i></div>
+      <div class="grid grid-cols-2 gap-10 mb-25">
+        <div class="bg-pink horiz-card">
+          <div class="bg-pink-light rounded-2xl shadow-[4px_5px_0px_0px_black] border-[3px] border-black lg-text w-fit px-4 py-2"> English 101 <i class="fa-solid fa-language"></i></div>
+          <div class="sm-text p-4">Learn how to read, write, spell and improve your grammar and communication skills. You will also practise writing essays and reading different types of texts.</div>
         </div>
-        <div class="bg-blue rounded-2xl px-8 py-4 shadow-[4px_5px_0px_0px_black] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
-          <div class="bg-blue-light rounded-2xl shadow-[4px_5px_0px_0px_black] border-[3px] border-black lg-text w-fit px-4 py-2"> Art </div>
-          <div class="sm-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James</div>
+        <div class="bg-blue horiz-card">
+          <div class="bg-blue-light rounded-2xl shadow-[4px_5px_0px_0px_black] border-[3px] border-black lg-text w-fit px-4 py-2"> Accounting <i class="fa-solid fa-calculator"></i></div>
+          <div class="sm-text p-4">Learn how to manage money, keep financial records, create budgets and understand basic accounts. You will also learn how businesses track their income and spending.</div>
         </div>
-        <div class="bg-red rounded-2xl px-8 py-4 shadow-[4px_5px_0px_0px_black] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
-          <div class="bg-red-light rounded-2xl shadow-[4px_5px_0px_0px_black] border-[3px] border-black lg-text w-fit px-4 py-2"> Art </div>
-          <div class="sm-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James</div>
+        <div class="bg-red horiz-card">
+          <div class="bg-red-light rounded-2xl shadow-[4px_5px_0px_0px_black] border-[3px] border-black lg-text w-fit px-4 py-2"> Home Economics <i class="fa-solid fa-house-chimney-user"></i></div>
+          <div class="sm-text p-4">Learn about cooking, healthy eating, food preparation and managing a home. You will also develop useful skills to help you in everyday life.</div>
         </div>
-        <div class="bg-green rounded-2xl px-8 py-4 shadow-[4px_5px_0px_0px_black] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
-          <div class="bg-green-light rounded-2xl shadow-[4px_5px_0px_0px_black] border-[3px] border-black lg-text w-fit px-4 py-2"> Art </div>
-          <div class="sm-text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James</div>
+        <div class="bg-green horiz-card">
+          <div class="bg-green-light rounded-2xl shadow-[4px_5px_0px_0px_black] border-[3px] border-black lg-text w-fit px-4 py-2"> Computing <i class="fa-solid fa-computer"></i></div>
+          <div class="sm-text p-4">Learn how to use computers, work with different programs, type documents and stay safe online. You will also practise using technology for school, work and daily tasks.</div>
         </div>
       </div>
 
       <div class="header-text">Events</div>
-
-
+      <div class="grid grid-cols-3 gap-10 mb-25">
+        <div class="bg-pink vert-card">
+          <div class="lg-text pb-2"> Movie Night </div>
+          <div class="sm-text mb-8">Join us for a fun movie night with free snacks, drinks, and great company! Bring your friends and enjoy a relaxing evening together.</div>
+          <img src="images/cinema.jpg" class="aspect-3/2 object-fill"> 
+          <div class="mt-32 py-6 mt-auto bg-white rounded-xl shadow-[4px_5px_1px_0px_black] outline outline-[3px] outline-offset-[-3px] outline-black text-nowrap btn-text"> READ MORE</div>
+        </div>
+        <div class="bg-orange vert-card">
+          <div class="lg-text pb-2"> Sports Day </div>
+          <div class="sm-text mb-8">Take part in fun games and sports with friends. All skill levels are welcome! Come along, get active, and meet new people.</div>
+          <img src="images/sports.jpg" class="aspect-3/2 object-fill"> 
+          <div class="mt-32 py-6 bg-white rounded-xl shadow-[4px_5px_1px_0px_black] outline outline-[3px] outline-offset-[-3px] outline-black text-nowrap btn-text"> READ MORE</div>
+        </div>
+        <div class="bg-aqua vert-card">
+          <div class="lg-text pb-2"> Quiz Night </div>
+          <div class="sm-text mb-8">Enjoy free pizza while testing your knowledge in a fun team quiz! Bring your friends and see which team are the trivia geniuses.</div>
+          <img src="images/quiz.jpg" class="aspect-3/2 object-fill"> 
+          <div class="mt-32 py-6 bg-white rounded-xl shadow-[4px_5px_1px_0px_black] outline outline-[3px] outline-offset-[-3px] outline-black text-nowrap btn-text"> READ MORE</div>
+        </div>
     </div>
+
+
+    <div class="header-text">Support</div>
   </body>
 </html>

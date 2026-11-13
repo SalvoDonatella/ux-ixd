@@ -14,6 +14,8 @@
   --color-green-light: #CAFFD3;
   --color-red: #FFB2BA;
   --color-red-light: #FFDFDF;
+  --color-orange: #FF7A5C;
+  --color-aqua: #69D2E7;
   
 
 
@@ -21,19 +23,31 @@
 
 @layer components {
   .header-text {
-    @apply text-7xl font-bold pb-4 pt-16
+    @apply text-8xl font-bold pb-4
   }
 
   .body-text {
-    @apply text-4xl font-normal pb-4
+    @apply text-3xl font-normal 
   }
 
   .lg-text {
-    @apply text-center text-5xl font-semibold
+    @apply text-4xl font-semibold
   }
 
   .sm-text {
-    @apply text-2xl font-normal pt-4 pb-8
+    @apply text-xl font-normal
+  }
+
+  .btn-text {
+    @apply text-xl font-bold text-center
+  }
+
+  .horiz-card {
+    @apply rounded-2xl px-6 py-4 shadow-[4px_5px_0px_0px_black] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden
+  }
+
+  .vert-card {
+    @apply flex flex-col rounded-2xl px-8 py-4 shadow-[4px_5px_0px_0px_black] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden
   }
 
 }
