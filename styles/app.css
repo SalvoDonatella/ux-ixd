@@ -1,39 +1,33 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sen", ui-sans-serif, system-ui, sans-serif;
 
   --color-white: #FFFFFF;
   --color-black: #000000;
   --color-purple: #A388EE;
   --color-pink: #FFB2EF;
-  --color-pink-light: #FCDFFF;
-  --color-blue: #B2CDFF;
-  --color-blue-light: #D2D7FF;
-  --color-green: #BEFFB2;
-  --color-green-light: #CAFFD3;
-  --color-red: #FFB2BA;
-  --color-red-light: #FFDFDF;
+  --color-blue: #69D2E7;
+  --color-red: #FF7A5C;
   
-
+  --spacing-2: 8px;
+  --spacing-4: 16px;
+  --spacing-6: 24px;
+  --spacing-16: 64px;
+  --spacing-32: 128px;
 
 }
 
 @layer components {
-  .header-text {
-    @apply text-7xl font-bold pb-4 pt-16
+  .header {
+    @apply text-8xl font-bold
   }
 
-  .body-text {
-    @apply text-4xl font-normal pb-4
+  .page-thin {
+    @apply text-6xl font-normal
   }
 
-  .lg-text {
-    @apply text-center text-5xl font-semibold
+  .card-bold {
+    @apply text-3xl font-bold
   }
-
-  .sm-text {
-    @apply text-2xl font-normal pt-4 pb-8
-  }
-
 }
