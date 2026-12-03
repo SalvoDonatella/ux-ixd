@@ -9,7 +9,6 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-black: #000000;
-    --spacing: 0.25rem;
     --text-3xl: 1.875rem;
     --text-3xl--line-height: calc(2.25 / 1.875);
     --text-6xl: 3.75rem;
@@ -187,9 +186,6 @@
   .row-span-2 {
     grid-row: span 2 / span 2;
   }
-  .row-span-6 {
-    grid-row: span 6 / span 6;
-  }
   .mb-16 {
     margin-bottom: var(--spacing-16);
   }
@@ -202,42 +198,17 @@
   .grid {
     display: grid;
   }
-  .table {
-    display: table;
-  }
-  .size-40 {
-    width: calc(var(--spacing) * 40);
-    height: calc(var(--spacing) * 40);
-  }
-  .border-collapse {
-    border-collapse: collapse;
-  }
-  .resize {
-    resize: both;
-  }
   .grid-flow-col {
     grid-auto-flow: column;
   }
   .grid-flow-row {
     grid-auto-flow: row;
   }
-  .grid-cols-4 {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-  .grid-cols-8 {
-    grid-template-columns: repeat(8, minmax(0, 1fr));
-  }
   .grid-cols-16 {
     grid-template-columns: repeat(16, minmax(0, 1fr));
   }
-  .grid-rows-2 {
-    grid-template-rows: repeat(2, minmax(0, 1fr));
-  }
   .grid-rows-3 {
     grid-template-rows: repeat(3, minmax(0, 1fr));
-  }
-  .grid-rows-4 {
-    grid-template-rows: repeat(4, minmax(0, 1fr));
   }
   .flex-col {
     flex-direction: column;
@@ -257,12 +228,6 @@
   .gap-16 {
     gap: var(--spacing-16);
   }
-  .gap-y-6 {
-    row-gap: var(--spacing-6);
-  }
-  .gap-y-16 {
-    row-gap: var(--spacing-16);
-  }
   .gap-y-32 {
     row-gap: var(--spacing-32);
   }
@@ -274,10 +239,6 @@
   }
   .rounded-\[100px\] {
     border-radius: 100px;
-  }
-  .border {
-    border-style: var(--tw-border-style);
-    border-width: 1px;
   }
   .border-4 {
     border-style: var(--tw-border-style);
@@ -313,18 +274,8 @@
   .py-4 {
     padding-block: var(--spacing-4);
   }
-  .py-16 {
-    padding-block: var(--spacing-16);
-  }
-  .underline {
-    text-decoration-line: underline;
-  }
   .shadow-\[4px_5px\] {
     --tw-shadow: 4px 5px var(--tw-shadow-color, currentcolor);
-    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-  }
-  .shadow-\[4px_5px_0px_0px_rgba\(0\,0\,0\,1\.00\)\] {
-    --tw-shadow: 4px 5px 0px 0px var(--tw-shadow-color, rgba(0,0,0,1.00));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
   .shadow-\[5px_4px\] {
