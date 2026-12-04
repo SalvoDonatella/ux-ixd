@@ -13,20 +13,44 @@
   --spacing-2: 8px;
   --spacing-4: 16px;
   --spacing-6: 24px;
+  --spacing-8: 32px;
   --spacing-16: 64px;
   --spacing-32: 128px;
+  --spacing-64: 256px;
 
+  --breakpoint-sm: 402px;
+  --breakpoint-md: 1000px;
 }
 
-@layer components {
-  .header {
+body {
+  max-width: 1280px;
+  margin: auto;
+}
+
+@utility header-sm {
+    @apply text-5xl font-bold
+  }
+
+@utility header {
     @apply text-8xl font-bold
   }
 
-  .page-thin {
+@utility page-thin {
     @apply text-6xl font-normal
   }
 
+@utility page-thin-sm {
+    @apply text-3xl font-normal
+  }
+
+  
+@utility full-bleed {
+  @apply w-100vw ml-calc(50% - 50vw);
+}
+
+
+
+@layer components {
   .card-bold-l {
     @apply text-4xl font-bold
   }
@@ -41,5 +65,29 @@
 
   .number-text {
     @apply text-lg font-medium text-white
+  }
+}
+
+@media only screen and (max-width: 1280px) {
+    .phone {
+        display: none;
+    }
+  }
+
+@media only screen and (max-width: 624px) {
+    .phone-small {
+        display: none;
+    }
+  }
+
+@media only screen and (max-width: 764px) {
+  .language {
+      display: none;
+  }
+}
+
+@media only screen and (max-width: 999px) {
+  .person {
+      display: none;
   }
 }
