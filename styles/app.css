@@ -45,7 +45,7 @@ body {
 
   
 @utility full-bleed {
-  @apply w-100vw ml-calc(50% - 50vw);
+    @apply w-[100vw] ml-[calc(50%_-_50vw)];
 }
 
 

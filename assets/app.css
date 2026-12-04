@@ -11,7 +11,6 @@
     --color-purple-100: oklch(94.6% 0.033 307.174);
     --color-black: #000000;
     --color-white: #FFFFFF;
-    --spacing: 0.25rem;
     --text-lg: 1.125rem;
     --text-lg--line-height: calc(1.75 / 1.125);
     --text-2xl: 1.5rem;
@@ -204,9 +203,6 @@
   .col-span-12 {
     grid-column: span 12 / span 12;
   }
-  .mt-16 {
-    margin-top: var(--spacing-16);
-  }
   .mt-32 {
     margin-top: var(--spacing-32);
   }
@@ -217,8 +213,8 @@
     margin-bottom: var(--spacing-32);
   }
   .full-bleed {
-    width: 100vw;
     margin-left: calc(50% - 50vw);
+    width: 100vw;
   }
   .flex {
     display: flex;
@@ -229,23 +225,11 @@
   .inline-flex {
     display: inline-flex;
   }
-  .table {
-    display: table;
-  }
   .h-\[274px\] {
     height: 274px;
   }
-  .w-\[134px\] {
-    width: 134px;
-  }
   .w-\[138px\] {
     width: 138px;
-  }
-  .border-collapse {
-    border-collapse: collapse;
-  }
-  .resize {
-    resize: both;
   }
   .grid-flow-row {
     grid-auto-flow: row;
@@ -289,18 +273,11 @@
   .overflow-hidden {
     overflow: hidden;
   }
-  .overflow-visible {
-    overflow: visible;
-  }
   .rounded-2xl {
     border-radius: var(--radius-2xl);
   }
   .rounded-\[100px\] {
     border-radius: 100px;
-  }
-  .border {
-    border-style: var(--tw-border-style);
-    border-width: 1px;
   }
   .border-4 {
     border-style: var(--tw-border-style);
@@ -332,12 +309,6 @@
   }
   .object-cover {
     object-fit: cover;
-  }
-  .object-center {
-    object-position: center;
-  }
-  .p-1 {
-    padding: var(--spacing);
   }
   .p-4 {
     padding: var(--spacing-4);
@@ -372,9 +343,6 @@
   .pt-16 {
     padding-top: var(--spacing-16);
   }
-  .pb-1 {
-    padding-bottom: var(--spacing);
-  }
   .pb-4 {
     padding-bottom: var(--spacing-4);
   }
@@ -398,9 +366,6 @@
     line-height: var(--tw-leading, var(--text-6xl--line-height));
     --tw-font-weight: var(--font-weight-normal);
     font-weight: var(--font-weight-normal);
-  }
-  .underline {
-    text-decoration-line: underline;
   }
   .shadow-\[4px_5px\] {
     --tw-shadow: 4px 5px var(--tw-shadow-color, currentcolor);
@@ -444,19 +409,8 @@
     .sm\:grid {
       display: grid;
     }
-    .sm\:size-\[100px\] {
-      width: 100px;
-      height: 100px;
-    }
-    .sm\:size-\[134px\] {
-      width: 134px;
-      height: 134px;
-    }
     .sm\:w-\[100px\] {
       width: 100px;
-    }
-    .sm\:w-\[134px\] {
-      width: 134px;
     }
     .sm\:grid-flow-row {
       grid-auto-flow: row;
