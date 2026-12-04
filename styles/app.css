@@ -27,7 +27,19 @@
     @apply text-6xl font-normal
   }
 
+  .card-bold-l {
+    @apply text-4xl font-bold
+  }
+
   .card-bold {
     @apply text-3xl font-bold
+  }
+
+  .card-medium {
+    @apply text-2xl font-medium
+  }
+
+  .number-text {
+    @apply text-lg font-medium text-white
   }
 }
