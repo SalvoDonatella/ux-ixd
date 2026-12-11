@@ -226,23 +226,11 @@
   .inline-flex {
     display: inline-flex;
   }
-  .table {
-    display: table;
-  }
   .h-\[274px\] {
     height: 274px;
   }
   .w-\[138px\] {
     width: 138px;
-  }
-  .w-\[210px\] {
-    width: 210px;
-  }
-  .border-collapse {
-    border-collapse: collapse;
-  }
-  .resize {
-    resize: both;
   }
   .grid-flow-row {
     grid-auto-flow: row;
@@ -289,10 +277,6 @@
   .rounded-\[100px\] {
     border-radius: 100px;
   }
-  .border {
-    border-style: var(--tw-border-style);
-    border-width: 1px;
-  }
   .border-4 {
     border-style: var(--tw-border-style);
     border-width: 4px;
@@ -320,9 +304,6 @@
   }
   .bg-red {
     background-color: var(--color-red);
-  }
-  .object-contain {
-    object-fit: contain;
   }
   .object-cover {
     object-fit: cover;
@@ -383,12 +364,6 @@
   }
   .text-nowrap {
     text-wrap: nowrap;
-  }
-  .text-wrap {
-    text-wrap: wrap;
-  }
-  .underline {
-    text-decoration-line: underline;
   }
   .shadow-\[4px_5px\] {
     --tw-shadow: 4px 5px var(--tw-shadow-color, currentcolor);
