@@ -3,16 +3,41 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Website</title>
+    <title>Recapture</title>
+
+    <script>
+    try {
+      var saved = localStorage.getItem("theme");
+      document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+    } catch (e) {
+      document.documentElement.dataset.theme = "light";
+    }
+  </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sen:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/app.css"/>
     <link rel="stylesheet" href="styles/app.css"/>
     <script src="https://kit.fontawesome.com/3236b1d823.js" crossorigin="anonymous"></script>
+    <script src="assets/theme.js" defer></script>
   </head>
+
+
     <body class="font-display bg-purple sm:px-8 sm:pb-8 md:px-16 md:pb-16 ">
-      <section class="bg-purple-100 full-bleed sm:grid sm:grid-sm:flow-col sm:grid-cols-4 md:grid-cols-12 mb-16 md:mb-32">
+
+    <section class="bg-purple-100 full-bleed flex flex-row-reverse gap-4 pt-8">
+      <a href="process.html" class="flex flex-row items-center bg-pink px-6 py-4 rounded-2xl outline outline-4 outline-offset-[-4px] outline-black overflow-hidden text-lg font-medium text-text">
+        <div> Design doc</div>
+        <img src="images/doc.png"/> 
+      </a>
+      <button type="button" data-theme-toggle aria-pressed="false" class="flex flex-row items-center bg-blue px-6 py-4 rounded-2xl outline outline-4 outline-offset-[-4px] outline-black overflow-hidden text-lg font-medium text-text">
+        <div> Dark mode </div>
+        <img src="images/moon.png"/> 
+      </button>
+    </section>
+
+      <section class="bg-purple-100 full-bleed sm:grid sm:grid-sm:flow-col sm:grid-cols-4 md:grid-cols-12 mb-8 md:mb-16">
         <div class="sm:p-8 md:p-16 sm:flex sm:flex-col sm:col-span-2 md:col-span-6 sm:gap-y-8 md:gap-y-64">
           <div class="header-sm md:header">Recapture</div>
           <div class="sm:page-thin-sm md:page-thin sm:flex"> Translation in the moment</div>
@@ -109,7 +134,7 @@
     <section class="mb-16 md:mb-32">
       <div class="flex items-center gap-6 mb-16">
         <div class="p-4 bg-black rounded-[100px]">
-          <img src="images/globe.png" />
+          <img class="fill-blue-500" src="images/camera.svg" />
         </div>
         <div class="header-sm md:header">Use</div>
       </div>
@@ -147,42 +172,41 @@
 
 <div class="grid grid-flow-row grid-cols-12 sm:gap-y-16 md:gap-y-32">
   <div class="flex flex-row items-center col-span-12 md:col-span-6 gap-6">
-    <div class="w-24 h-24 rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-blue" style="border-radius: 50%;">
+    <div class="rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-blue" style="border-radius: 50%;">
       <img class="w-full h-full object-contain" src="images/map.png"/>
     </div>
     <div class="md:page-thin sm:page-thin-sm">Maps</div>
   </div>
   <div class="flex flex-row items-center col-span-12 md:col-span-6 gap-6">
-    <div class="w-24 h-24 rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-blue" style="border-radius: 50%;">
+    <div class="rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-blue" style="border-radius: 50%;">
       <img class="w-full h-full object-contain" src="images/poster.png"/>
     </div>
     <div class="md:page-thin sm:page-thin-sm">Posters</div>
   </div>
   <div class="flex flex-row items-center col-span-12 md:col-span-6 gap-6">
-    <div class="w-24 h-24 rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-pink" style="border-radius: 50%;">
+    <div class="rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-pink" style="border-radius: 50%;">
       <img class="w-full h-full object-contain" src="images/sign.png"/>
     </div>
     <div class="md:page-thin sm:page-thin-sm">Signs</div>
   </div>
   <div class="flex flex-row items-center col-span-12 md:col-span-6 gap-6">
-    <div class="w-24 h-24 rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-pink" style="border-radius: 50%;">
+    <div class="rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-pink" style="border-radius: 50%;">
       <img class="w-full h-full object-contain" src="images/instructions.png"/>
     </div>
     <div class="md:page-thin sm:page-thin-sm">Instructions</div>
   </div>
   <div class="flex flex-row items-center col-span-12 md:col-span-6 gap-6">
-    <div class="w-24 h-24 rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-red" style="border-radius: 50%;">
+    <div class="rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-red" style="border-radius: 50%;">
       <img class="w-full h-full object-contain" src="images/plaque.png"/>
     </div>
     <div class="md:page-thin sm:page-thin-sm">Plaques</div>
   </div>
   <div class="flex flex-row items-center col-span-12 md:col-span-6 gap-6">
-    <div class="w-24 h-24 rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-red" style="border-radius: 50%;">
+    <div class="rounded-full p-4 shadow-[4px_5px] border-4 border-black shrink-0 flex items-center justify-center bg-red" style="border-radius: 50%;">
       <img class="w-full h-full object-contain" src="images/other.png"/>
     </div>
     <div class="md:page-thin sm:page-thin-sm text-nowrap">And more!</div>
   </div>
-</div>
     </section>
 
     <section class="mb-16 md:mb-32">
@@ -190,12 +214,70 @@
         <div class="p-4 bg-black rounded-[100px]">
           <img src="images/user.png" />
         </div>
-        <div class="header-sm md:header">Use</div>
+        <div class="header-sm md:header">Our users</div>
       </div>
-    </section>
 
-    <section>
-      <a href="process.html">link text</a>
+      <div class="grid grid-flow-row grid-cols-12 sm:gap-y-8 md:gap-y-16 mb-16 md:mb-32">
+        <div class="flex flex-row items-center col-span-12 md:col-span-6 gap-6">
+          <img class="phone-small" src="images/girl.png"/>
+          <div class="flex flex-col gap-4 bg-red px-6 py-6 rounded-2xl shadow-[5px_4px] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
+              <div class="card-bold-l">Serena</div>
+              <div class="card-medium">I use recapture for my studies in unfamiliar places. It helps me to learn new things.</div>
+          </div>
+        </div>
+        <div class="flex flex-row items-center col-span-12 md:col-span-6 gap-6">
+          <img class="phone-small" src="images/guy.png"/>
+          <div class="flex flex-col gap-4 bg-red px-6 py-6 rounded-2xl shadow-[5px_4px] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
+              <div class="card-bold-l">Mateus</div>
+              <div class="card-medium">I started using Recapture when traveling new cities, getting around has never been easier.</div>
+          </div>
+        </div>
+          <div class="flex flex-row items-center col-span-12 md:col-span-6 gap-6">
+          <img class="phone-small" src="images/girl2.png"/>
+          <div class="flex flex-col gap-4 bg-pink px-6 py-6 rounded-2xl shadow-[5px_4px] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
+              <div class="card-bold-l">Angela</div>
+              <div class="card-medium">I downloaded recapture to use for a small project, but I kept it because it's so useful.</div>
+          </div>
+        </div>
+        <div class="flex flex-row items-center col-span-12 md:col-span-6 gap-6">
+          <img class="phone-small" src="images/guy2.png"/>
+          <div class="flex flex-col gap-4 bg-pink px-6 py-6 rounded-2xl shadow-[5px_4px] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
+              <div class="card-bold-l">Patrice</div>
+              <div class="card-medium">My friend said to download recapture and I have used it almost every day since. </div>
+          </div>
+        </div>
+      </div>
+
+    <div class="text-blue text-5xl md:text-8xl font-bold">
+      <div> "</div>
+      <div class="text-center"> What a cool app!</div>
+      <div class="text-right"> "</div>
+    </div>
+
+
+    <div class="grid grid-flow-row grid-cols-12 sm:gap-y-8 md:gap-y-16 mb-16 md:mb-32">
+      <div class="flex flex-row items-center col-span-12 gap-6">
+        <img class="phone-small" src="images/guy.png"/>
+        <div class="flex flex-col gap-4 bg-red px-6 py-6 rounded-2xl shadow-[5px_4px] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
+            <div class="card-bold-l">Jacques</div>
+            <div class="card-medium">It helps me not only with my work, but in my daily life. Anytime I do not understand something, I know Recapature will help.</div>
+        </div>
+      </div>
+      <div class="flex flex-row items-center col-span-12 gap-6">
+        <div class="flex flex-col gap-4 bg-pink px-6 py-6 rounded-2xl shadow-[5px_4px] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
+            <div class="card-bold-l">Olive</div>
+            <div class="card-medium">I use recapture for my studies in unfamiliar places. It helps me to learn new things .</div>
+        </div>
+      <img class="phone-small" src="images/girl.png"/>
+      </div>
+      <div class="flex flex-row items-center col-span-12 gap-6">
+        <img class="phone-small" src="images/guy2.png"/>
+        <div class="flex flex-col gap-4 bg-blue px-6 py-6 rounded-2xl shadow-[5px_4px] outline outline-4 outline-offset-[-4px] outline-black overflow-hidden">
+            <div class="card-bold-l">Baz</div>
+            <div class="card-medium">I use recapture for my studies in unfamiliar places. It helps me to learn new things .</div>
+        </div>
+      </div>
+    </div>
     </section>
   </body>
 </html>
